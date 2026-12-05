@@ -124,6 +124,7 @@ if __name__ == "__main__":
             save_spectrograms=save_spectrograms,
             save_predictions=save_predictions,
             verbose=args["verbose"],
+            target_sample_rate=config.get("sample_rate", 4000),
         )
 
         logging.info(f"Saving the results")
